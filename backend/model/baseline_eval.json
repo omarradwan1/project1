@@ -1,0 +1,15 @@
+{
+  "samples_evaluated": 1525,
+  "top1_accuracy": 0.960656,
+  "drift_proxy": {
+    "sample_count": 1525,
+    "mean_confidence": 0.965365,
+    "p05_confidence": 0.681346,
+    "p95_confidence": 0.999997,
+    "low_confidence_rate": 0.026885,
+    "prediction_entropy": 0.05
+  },
+  "dataset_root": "backend/data/tomato_combined_medium",
+  "samples_requested": 1525,
+  "samples_used": 1525
+}

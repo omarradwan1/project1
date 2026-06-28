@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "active_version": "robust-tomato-combined-v2",
+  "versions": [
+    {
+      "version": "bootstrap-20260328",
+      "created_at": "2026-03-28T00:00:00+00:00",
+      "updated_at": "2026-03-28T00:00:00+00:00",
+      "source": {
+        "type": "bootstrap",
+        "commit_sha": "local-workspace"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "plantify_model.pth",
+          "sha256": "fd03b705b0ec67517d2d87829138d83f073d33b3f8ca7176034d38b94c9de281",
+          "size_bytes": 122495102
+        },
+        "onnx": {
+          "path": "backend/model/plantify_model.onnx",
+          "sha256": "4739644d5cb0fc8e35a393f03da1fdd659f00e66552b94ad8410a92012288d55",
+          "size_bytes": 35899718
+        },
+        "labels": {
+          "path": "backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1223
+        }
+      }
+    },
+    {
+      "version": "custom-20260618-091706",
+      "created_at": "2026-06-18T09:17:06.217919+00:00",
+      "updated_at": "2026-06-18T09:17:06.217919+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 1,
+        "dataset": "synthetic_bootstrap",
+        "timestamp": "2026-06-18T09:17:06.217919+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "e8454cb522268aab0f1b60ad26f08e7d13fdd7f81fc834e530788559d8c6f2e7",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "e49facb83a8c13dec7db73412b806598172c30b00cf68a92ea797d1797a15b04",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "custom-20260618-091929",
+      "created_at": "2026-06-18T09:19:29.689379+00:00",
+      "updated_at": "2026-06-18T09:19:29.689379+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 1,
+        "dataset": "synthetic_bootstrap",
+        "timestamp": "2026-06-18T09:19:29.689379+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "08ac99059d8419ddfdb3d4c5c8bff7a9bb8cf3bbe8314e365bbca247f940d0a5",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "a358938e4e39a9ad36617f36a801ed508208100e74493988ddee04073457d0ee",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "mini-test-1",
+      "created_at": "2026-06-18T09:50:40.058382+00:00",
+      "updated_at": "2026-06-18T09:50:40.058382+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 1,
+        "dataset": "backend/data/plantvillage_mini",
+        "timestamp": "2026-06-18T09:50:40.058382+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "94a46077147d8197784ec9a9a7f987b7020fa96268da4be8712626759f3fd5c7",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "89c597f6a853f10e7516be0936e916ac00062a4466b200a485470fe84ea83d23",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "full-accuracy-v1",
+      "created_at": "2026-06-18T10:55:23.962271+00:00",
+      "updated_at": "2026-06-18T10:55:23.962271+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend/data/plantvillage",
+        "timestamp": "2026-06-18T10:55:23.962271+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "44b020dddfd167777a42c763c899e8404392b8a41870fa18e00a4ab452fe4c6b",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "4d55465fd2f14edfcb255185fb25f72ca44d45e267c11919cd7777ac19d8d6de",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "mini-test-augmented",
+      "created_at": "2026-06-18T12:16:50.462923+00:00",
+      "updated_at": "2026-06-18T12:16:50.462923+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 1,
+        "dataset": "backend/data/plantvillage_mini",
+        "timestamp": "2026-06-18T12:16:50.462923+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "eb897b46fd3a95826f9d3f3791f59422a26e40b2e235d88d439d1a75b34d6b26",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "166f7c06f0071390c4fd9f3844856bc50d1f8445b2ee3d63e7e6885d404df638",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "robust-model-v1",
+      "created_at": "2026-06-18T14:18:11.111205+00:00",
+      "updated_at": "2026-06-18T14:18:11.111205+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend/data/plantvillage",
+        "timestamp": "2026-06-18T14:18:11.111205+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "e58aa3ffc5318a7876cea916d8acf3ecd1273faf9ee48cfab422c714c80de2f0",
+          "size_bytes": 6359405
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "4b87def5353a9cd2b0b59320a8a2c8883f68b98f1e13d214a61acc8b443f72fc",
+          "size_bytes": 6241625
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "robust-mini-v1",
+      "created_at": "2026-06-18T15:28:35.297875+00:00",
+      "updated_at": "2026-06-18T15:28:35.297875+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend\\data\\plantvillage_mini",
+        "timestamp": "2026-06-18T15:28:35.297875+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "7a2fb6225d4a93926f5636306ff9a40c78b375daddeb7ec72356967938af34f2",
+          "size_bytes": 17206145
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "7ea91fc2316cef1882c3eda6966cae0153f4eaccf8ea5a1ed5ceb946cb6c533e",
+          "size_bytes": 16998194
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "robust-full-v1",
+      "created_at": "2026-06-19T01:02:39.134867+00:00",
+      "updated_at": "2026-06-19T01:02:39.134867+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend\\data\\plantvillage",
+        "timestamp": "2026-06-19T01:02:39.134867+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "04edaae638057ec76eb5fe4e09de377726718acf667267bbc72728a4d878cf86",
+          "size_bytes": 17206145
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "bede71be16dc44b7ef5bb3de10f1829f6d58c704a75b0392547c16f52564c472",
+          "size_bytes": 16998194
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "robust-mini-v2",
+      "created_at": "2026-06-19T09:18:23.013947+00:00",
+      "updated_at": "2026-06-19T09:18:23.013947+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend\\data\\plantvillage_mini",
+        "timestamp": "2026-06-19T09:18:23.013947+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "6f045a1d17988f4fb0712361c13c912b9e5395e9ad088ebfe70d9e7c52dbec8a",
+          "size_bytes": 17206145
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "b3e6c115fcdd74acf42390c430fe2ccc5c52e43b5711e42f611680c7ea3ce828",
+          "size_bytes": 16998194
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "f8988b3e341acb2e461ea8dd1caf9d3492a925405a32bcc57a79113237842aa4",
+          "size_bytes": 1215
+        }
+      }
+    },
+    {
+      "version": "robust-tomato-mini-v1",
+      "created_at": "2026-06-19T09:26:33.588595+00:00",
+      "updated_at": "2026-06-19T09:26:33.588595+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend\\data\\plantvillage_mini",
+        "timestamp": "2026-06-19T09:26:33.588595+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "2f16b00f17707a97269d683847c58ff878304f783ed58bf3cc05a0d31143a407",
+          "size_bytes": 17062657
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "3260c88c318daf987298f0e60d9aaa0cb18213c54d43caa3a114c80386e38d85",
+          "size_bytes": 16854720
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    },
+    {
+      "version": "robust-tomato-full-v1",
+      "created_at": "2026-06-19T12:03:11.949632+00:00",
+      "updated_at": "2026-06-19T12:03:11.949632+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 10,
+        "dataset": "backend\\data\\plantvillage",
+        "timestamp": "2026-06-19T12:03:11.949632+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "b6ed767da60bbeb8538ddaefb0ed8bd9567b5dbf06f2225788b6bef876558245",
+          "size_bytes": 17062657
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "ca437d20ae960ac69cc77e8e5dd2118ffe91882c2cabe568dc5f3f2a2b311464",
+          "size_bytes": 16854720
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    },
+    {
+      "version": "custom-20260624-153717",
+      "created_at": "2026-06-24T15:37:17.882105+00:00",
+      "updated_at": "2026-06-24T15:37:17.882105+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 1,
+        "dataset": "backend/data/plantvillage",
+        "timestamp": "2026-06-24T15:37:17.882105+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "2b6970d9d6c2ebbb318da696f66a99a1884fe34988e8b029627591d77bedbecd",
+          "size_bytes": 6244589
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "ccc03be8cac028d399a35c48facaeecaa6cc0b34b7ed2051d5db68816909a7c4",
+          "size_bytes": 6126823
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    },
+    {
+      "version": "custom-20260624-171356",
+      "created_at": "2026-06-24T17:13:56.266148+00:00",
+      "updated_at": "2026-06-24T17:13:56.266148+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 5,
+        "dataset": "backend/data/tomato_plantdoc",
+        "timestamp": "2026-06-24T17:13:56.266148+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "afd4424e83c2510062241a0174552c8755b138ab5452c7b6f9c2394fe669d632",
+          "size_bytes": 17062657
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "8f2dffc6d061f2612fbc69693dcc94235e1d3a6eae31f677eb8ed3401273c3a9",
+          "size_bytes": 16854720
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    },
+    {
+      "version": "robust-tomato-combined-v1",
+      "created_at": "2026-06-25T15:40:42.448247+00:00",
+      "updated_at": "2026-06-25T15:40:42.448247+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 8,
+        "dataset": "backend/data/tomato_combined_small",
+        "timestamp": "2026-06-25T15:40:42.448247+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "31404592a8db67d3de7fcfce12f71fbb036526f566461849e2d057ea5dfc7033",
+          "size_bytes": 17062657
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "8776266c13a726a117372701ccc02b71b6f55ac14fd2f17c8fe6a9a2354aba20",
+          "size_bytes": 16854720
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    },
+    {
+      "version": "robust-tomato-combined-v2",
+      "created_at": "2026-06-25T16:55:00.462451+00:00",
+      "updated_at": "2026-06-25T16:55:00.462451+00:00",
+      "source": {
+        "type": "custom_training",
+        "epochs": 8,
+        "dataset": "backend/data/tomato_combined_medium",
+        "timestamp": "2026-06-25T16:55:00.462451+00:00"
+      },
+      "artifacts": {
+        "checkpoint": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.pth",
+          "sha256": "e763ae4f8d3dcecf845e4f81b573e1b93adb5af482b0017ba920251da541658e",
+          "size_bytes": 17062657
+        },
+        "onnx": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/plantify_model.onnx",
+          "sha256": "1e970e27c9ae65bd5ba9cd073ee78c10700eef9b8e08b50483537ab2bdde1aaf",
+          "size_bytes": 16854720
+        },
+        "labels": {
+          "path": "C:/Users/Radwan/Desktop/Plant_disesase/plantify-main/plantify-clean-main/backend/model/classes.json",
+          "sha256": "2e1cd18a0875564a70dbee37a610a0b8ed4ded90e69adbfb432e4e619bdd2651",
+          "size_bytes": 318
+        }
+      }
+    }
+  ]
+}
